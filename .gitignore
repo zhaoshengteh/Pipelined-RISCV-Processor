@@ -1,0 +1,9 @@
+build_quartus/
+results/*.vvp
+results/*.vcd
+results/*.hex
+results/*_rtl.txt
+*.log
+*.jou
+__pycache__/
+*.pyc
