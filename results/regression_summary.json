@@ -1,0 +1,42 @@
+[
+  {
+    "program": "fibonacci",
+    "status": "PASS",
+    "halt_code": 610,
+    "cycles": 154,
+    "instret": 121,
+    "stalls": 0,
+    "flushes": 16,
+    "cpi": 1.273
+  },
+  {
+    "program": "array_sum",
+    "status": "PASS",
+    "halt_code": 550,
+    "cycles": 150,
+    "instret": 101,
+    "stalls": 10,
+    "flushes": 19,
+    "cpi": 1.485
+  },
+  {
+    "program": "bubble_sort",
+    "status": "PASS",
+    "halt_code": 87,
+    "cycles": 353,
+    "instret": 239,
+    "stalls": 29,
+    "flushes": 42,
+    "cpi": 1.477
+  },
+  {
+    "program": "hazard_stress",
+    "status": "PASS",
+    "halt_code": 434,
+    "cycles": 44,
+    "instret": 36,
+    "stalls": 1,
+    "flushes": 3,
+    "cpi": 1.222
+  }
+]

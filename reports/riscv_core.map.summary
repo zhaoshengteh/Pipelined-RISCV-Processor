@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Sun Dec 27 15:14:19 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : riscv_core
+Top-level Entity Name : riscv_core
+Family : Cyclone IV E
+Total logic elements : 4,272
+    Total combinational functions : 3,062
+    Dedicated logic registers : 1,723
+Total registers : 1723
+Total pins : 367
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
