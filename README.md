@@ -105,6 +105,8 @@ riscv_soc_top
 | `examples/bubble_sort.s` (8 signed ints) | `87` (`-12+99`) | **PASS (100% bit-exact)** | 353 | 239 | 29 | 42 | **1.477** |
 | `examples/hazard_stress.s` (all hazards) | `434` (`0x1B2`) | **PASS (100% bit-exact)** | 44 | 36 | 1 | 3 | **1.222** |
 
+![RV32I Benchmark CPI & Hazard Overhead](docs/cpi_breakdown.png)
+
 ## Validation Status
 
 | Check | Tool / Target | Status | Details |
