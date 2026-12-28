@@ -7,8 +7,8 @@
 `timescale 1ns / 1ps
 
 module dmem #(
-    parameter int    MEM_WORDS = 1024,
-    parameter string INIT_FILE = ""
+    parameter int MEM_WORDS = 1024,
+    parameter     INIT_FILE = ""
 ) (
     input  logic        clk,
     input  logic        mem_write,

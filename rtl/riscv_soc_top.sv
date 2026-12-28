@@ -7,9 +7,9 @@
 `timescale 1ns / 1ps
 
 module riscv_soc_top #(
-    parameter int    IMEM_WORDS = 512,
-    parameter int    DMEM_WORDS = 512,
-    parameter string IMEM_INIT  = ""
+    parameter int IMEM_WORDS = 512,
+    parameter int DMEM_WORDS = 512,
+    parameter     IMEM_INIT  = ""
 ) (
     input  logic        clk,
     input  logic        rst_n,
